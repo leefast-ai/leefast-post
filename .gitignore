@@ -1,0 +1,5 @@
+# Binaries & build artifacts
+/leefast-post
+*.exe
+*.test
+*.out
