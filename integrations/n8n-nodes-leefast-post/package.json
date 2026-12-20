@@ -1,0 +1,57 @@
+{
+  "name": "n8n-nodes-leefast-post",
+  "version": "0.1.0",
+  "description": "n8n community node for Leefast Post — draft-first multi-platform social publishing, media compliance, scheduling, and analytics",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "leefast-post",
+    "social-media",
+    "scheduling",
+    "publishing"
+  ],
+  "license": "MIT",
+  "homepage": "https://post.leefast.com",
+  "author": {
+    "name": "Leefast AI",
+    "url": "https://github.com/leefast-ai/leefast-post"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leefast-ai/leefast-post.git",
+    "directory": "integrations/n8n-nodes-leefast-post"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc && node scripts/copy-assets.mjs",
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/LeefastPostApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/LeefastPost/LeefastPost.node.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "n8n-workflow": "^1.100.0",
+    "typescript": "^5.8.3"
+  }
+}

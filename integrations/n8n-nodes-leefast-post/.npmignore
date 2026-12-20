@@ -1,0 +1,9 @@
+node_modules/
+test/
+scripts/
+*.ts
+!*.d.ts
+tsconfig.json
+.gitignore
+*.tgz
+.DS_Store
